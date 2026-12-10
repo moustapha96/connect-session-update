@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Qualité d\u0027image maximale fixe, tableau de bord des machines, barre d\u0027outils adaptative, déverrouillage à distance, accès avant ouverture de session.",
+    "notes":  "Correction : l\u0027expulsion d\u0027un client par l\u0027administrateur est immédiate. Qualité d\u0027image maximale fixe, déverrouillage à distance.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.4.2/ConnectSession-Client-Setup-1.4.2.exe",
-    "version":  "1.4.2",
-    "sha256":  "466f5396c8941b2f0ca5a9beb2e75c40da12876f78848cff81992cd88f449af6"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.4.3/ConnectSession-Client-Setup-1.4.3.exe",
+    "version":  "1.4.3",
+    "sha256":  "f2a98710ff7e56f10d9e5fa835b2decf895719a4c8f34cdd72186524f69c518c"
 }
