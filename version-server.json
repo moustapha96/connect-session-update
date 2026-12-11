@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Interface du client plus compacte : textes, cartes, barre latérale et boutons réduits.",
+    "notes":  "Panneau d\u0027administration : attend le démarrage du serveur local au lieu d\u0027afficher « refuse la connexion ».",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.1/ConnectSession-Serveur-Setup-1.7.1.exe",
-    "version":  "1.7.1",
-    "sha256":  "cea0468e747b90ffd5287b962171b832e14227512a45c74d9c0a520952a5afec"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.2/ConnectSession-Serveur-Setup-1.7.2.exe",
+    "version":  "1.7.2",
+    "sha256":  "f938f5f902b5db48694f9f4a078819693c73a805d8f28a400b24ea1d0efc45a2"
 }
