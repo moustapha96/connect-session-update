@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Console centrale (inventaire, journaux, blocage à distance), signal de vie, interface adaptative, qualité maximale, déverrouillage à distance.",
+    "notes":  "Correction de la mise à jour automatique du serveur (installateur figé quand le panneau d\u0027administration était ouvert). Console centrale, qualité maximale, déverrouillage à distance.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.5.0/ConnectSession-Serveur-Setup-1.5.0.exe",
-    "version":  "1.5.0",
-    "sha256":  "1d1ce8cfaf5f17e1735026e024e5c107f8efa673c5c4ecb45792ef7bc68a7a29"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.5.4/ConnectSession-Serveur-Setup-1.5.4.exe",
+    "version":  "1.5.4",
+    "sha256":  "6e4a0fe10635213e279c7662cc47f75c1a87eb763f7942402f113db92ff17784"
 }
