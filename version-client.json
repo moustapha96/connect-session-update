@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Réinitialisation du mot de passe d\u0027un serveur depuis la console, mise à jour automatique du serveur corrigée, console centrale, qualité maximale, déverrouillage à distance.",
+    "notes":  "Nouvelle interface du client : thème clair moderne (bascule sombre), barre latérale à sections, cartes de machines, adaptation aux petites fenêtres.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.6.0/ConnectSession-Client-Setup-1.6.0.exe",
-    "version":  "1.6.0",
-    "sha256":  "d8ab15ce0e6d5c413148b84997b2a8d57873f440e5fbbf1aa9579f7486fe4667"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.0/ConnectSession-Client-Setup-1.7.0.exe",
+    "version":  "1.7.0",
+    "sha256":  "c41a368dc6100a267961cbf9632cd3ae6baeb263e1cf191e990de098e661391f"
 }
