@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Correction : l\u0027expulsion d\u0027un client par l\u0027administrateur est immédiate. Qualité d\u0027image maximale fixe, déverrouillage à distance.",
+    "notes":  "Console centrale (inventaire, journaux, blocage à distance), signal de vie, interface adaptative, qualité maximale, déverrouillage à distance.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.4.3/ConnectSession-Serveur-Setup-1.4.3.exe",
-    "version":  "1.4.3",
-    "sha256":  "f5c83e07b9ad2df08f2cdf3d2d9b833a78cea88e1e6728bd81da2e6db3ed90dd"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.5.0/ConnectSession-Serveur-Setup-1.5.0.exe",
+    "version":  "1.5.0",
+    "sha256":  "1d1ce8cfaf5f17e1735026e024e5c107f8efa673c5c4ecb45792ef7bc68a7a29"
 }
