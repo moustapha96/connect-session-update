@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Nouvelle interface du client : thème clair moderne (bascule sombre), barre latérale à sections, cartes de machines, adaptation aux petites fenêtres.",
+    "notes":  "Interface du client plus compacte : textes, cartes, barre latérale et boutons réduits.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.0/ConnectSession-Serveur-Setup-1.7.0.exe",
-    "version":  "1.7.0",
-    "sha256":  "5946cfb95d5c00e9d5797438d7150bed9080f37abc208f006ea68f887cba9ddf"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.1/ConnectSession-Serveur-Setup-1.7.1.exe",
+    "version":  "1.7.1",
+    "sha256":  "cea0468e747b90ffd5287b962171b832e14227512a45c74d9c0a520952a5afec"
 }
