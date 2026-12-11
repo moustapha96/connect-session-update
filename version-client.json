@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Correction de la mise à jour automatique du serveur (installateur figé quand le panneau d\u0027administration était ouvert). Console centrale, qualité maximale, déverrouillage à distance.",
+    "notes":  "Réinitialisation du mot de passe d\u0027un serveur depuis la console, mise à jour automatique du serveur corrigée, console centrale, qualité maximale, déverrouillage à distance.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.5.4/ConnectSession-Client-Setup-1.5.4.exe",
-    "version":  "1.5.4",
-    "sha256":  "4810e08863bb9118fffcff05bb31c5acd5a67aaaca91f0d236db421185db961d"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.6.0/ConnectSession-Client-Setup-1.6.0.exe",
+    "version":  "1.6.0",
+    "sha256":  "d8ab15ce0e6d5c413148b84997b2a8d57873f440e5fbbf1aa9579f7486fe4667"
 }
