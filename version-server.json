@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Interface client/panneau : tailles minimales des fenêtres (rien ne se chevauche en petite fenêtre), tableau des clients connectés plus lisible (colonnes ajustées à leur contenu, barre de défilement si besoin), petites corrections d\u0027habillage de texte.",
+    "notes":  "Formulaire de connexion simplifié (port masqué derrière « Options avancées »), recherche des serveurs sur le réseau local, vue en mosaïque des sessions ouvertes, et vue côte à côte pour afficher deux sessions en même temps.",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.3/ConnectSession-Serveur-Setup-1.7.3.exe",
-    "version":  "1.7.3",
-    "sha256":  "faf259e1b61fa22c1e7acb94db616de4e80516a8815e8d0eb7ad3781d0959a3c"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.4/ConnectSession-Serveur-Setup-1.7.4.exe",
+    "version":  "1.7.4",
+    "sha256":  "48c85fd834f866b88b31ccb58d2cb14d9c02625592c73c857177d5822dfad7f5"
 }
