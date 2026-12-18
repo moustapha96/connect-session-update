@@ -1,7 +1,7 @@
 ﻿{
-    "notes":  "Formulaire de connexion simplifié (port masqué derrière « Options avancées »), recherche des serveurs sur le réseau local, vue en mosaïque des sessions ouvertes, et vue côte à côte pour afficher deux sessions en même temps.",
+    "notes":  "Recherche des serveurs sur le reseau local et vue cote a cote testees de bout en bout. Interface client et panneau d administration remanies en galerie de cartes (apercu de l ecran distant pour le client, fiche compacte avec deconnexion directe pour le serveur).",
     "page":  "https://github.com/moustapha96/connect-session-update/releases/latest",
-    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.4/ConnectSession-Serveur-Setup-1.7.4.exe",
-    "version":  "1.7.4",
-    "sha256":  "48c85fd834f866b88b31ccb58d2cb14d9c02625592c73c857177d5822dfad7f5"
+    "url":  "https://github.com/moustapha96/connect-session-update/releases/download/v1.7.5/ConnectSession-Serveur-Setup-1.7.5.exe",
+    "version":  "1.7.5",
+    "sha256":  "dedb843b7ccc8c27820adfe4d941622150dc11440dcdf37c24e21ed2c9f40059"
 }
